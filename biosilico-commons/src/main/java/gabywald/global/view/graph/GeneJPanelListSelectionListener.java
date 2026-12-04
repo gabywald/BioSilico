@@ -3,9 +3,8 @@ package gabywald.global.view.graph;
 import javax.swing.event.ListSelectionEvent;
 import javax.swing.event.ListSelectionListener;
 
-import gabywald.utilities.logger.Logger.LoggerLevel;
-
 import gabywald.utilities.logger.Logger;
+import gabywald.utilities.logger.Logger.LoggerLevel;
 
 /**
  * 
